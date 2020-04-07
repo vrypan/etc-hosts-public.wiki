@@ -1,0 +1,1 @@
+[etc-hosts](https://etc-hosts.com/) is a dynamic DNS service crafted with care.
